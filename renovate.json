@@ -2,7 +2,16 @@
   "extends": [
     "config:base"
   ],
-  "patch": {
-    "automerge": true
-  }
+  "minimumReleaseAgePackageManagerSync": true,
+  "npm": {
+    "minimumReleaseAge": "1 day",
+    "internalChecksFilter": "strict"
+  },
+  "packageRules": [
+    {
+      "matchUpdateTypes": ["patch"],
+      "automerge": true
+    }
+  ],
+  "platformAutomerge": true
 }
